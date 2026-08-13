@@ -243,11 +243,10 @@
   .photo-halo{
     position:relative;padding:3px;border-radius:calc(var(--radius) + 3px);
     background:conic-gradient(from 0deg, var(--teal), var(--amber), var(--teal-dim), var(--teal));
-    opacity:.55;animation:halo-spin 16s linear infinite;
+    opacity:.55;
     transition:opacity .4s ease;
   }
   .photo-halo:hover{opacity:.9;}
-  @keyframes halo-spin{to{transform:rotate(360deg);}}
 
   .corner{position:absolute;width:16px;height:16px;z-index:3;opacity:0;transition:opacity .4s ease;}
   .photo-frame:hover .corner{opacity:.8;}
